@@ -1,0 +1,19 @@
+{
+  "enabledMcpjsonServers": [
+    "github"
+  ],
+  "enableAllProjectMcpServers": true,
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python scripts/sync_prd.py",
+            "statusMessage": "PRD 동기화 중..."
+          }
+        ]
+      }
+    ]
+  }
+}

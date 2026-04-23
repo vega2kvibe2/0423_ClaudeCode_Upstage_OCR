@@ -1,0 +1,65 @@
+- generic [ref=e3]:
+  - generic:
+    - img
+  - generic [ref=e4]:
+    - generic [ref=e8]:
+      - heading "영수증 지출 관리 API 1.0.0 OAS 3.1" [level=1] [ref=e9]:
+        - text: 영수증 지출 관리 API
+        - generic [ref=e10]:
+          - generic [ref=e12]: 1.0.0
+          - generic [ref=e14]: OAS 3.1
+      - link "/openapi.json" [ref=e15] [cursor=pointer]:
+        - /url: /openapi.json
+        - generic [ref=e16]: /openapi.json
+    - generic [ref=e21]:
+      - heading "default Collapse operation" [level=3] [ref=e22] [cursor=pointer]:
+        - link "default" [ref=e23]:
+          - /url: "#/default"
+        - button "Collapse operation" [expanded] [ref=e24]:
+          - img [ref=e25]
+      - generic [ref=e30]:
+        - generic [ref=e31] [cursor=pointer]:
+          - button "GET / Health Check" [expanded] [active] [ref=e32]:
+            - generic [ref=e33]: GET
+            - generic [ref=e34]:
+              - link / [ref=e36]:
+                - /url: "#/default/health_check__get"
+              - generic [ref=e37]: Health Check
+          - generic "Copy to clipboard" [ref=e43]:
+            - img [ref=e44]
+          - button "get /" [expanded] [ref=e40]:
+            - img [ref=e45]
+        - generic [ref=e48]:
+          - generic [ref=e49]:
+            - generic [ref=e50]:
+              - heading "Parameters" [level=4] [ref=e53] [cursor=pointer]
+              - button "Try it out" [ref=e55] [cursor=pointer]
+            - paragraph [ref=e58]: No parameters
+          - generic [ref=e60]:
+            - heading "Responses" [level=4] [ref=e62]
+            - region [ref=e64]:
+              - rowgroup [ref=e65]:
+                - row "Code Description Links" [ref=e66]:
+                  - cell "Code" [ref=e67]
+                  - cell "Description" [ref=e68]
+                  - cell "Links" [ref=e69]
+              - rowgroup [ref=e70]:
+                - row "200 Successful Response Media type application/json Controls Accept header. Example Value No links" [ref=e71]:
+                  - cell "200" [ref=e72]
+                  - cell "Successful Response Media type application/json Controls Accept header. Example Value" [ref=e73]:
+                    - paragraph [ref=e76]: Successful Response
+                    - generic [ref=e78]:
+                      - generic [ref=e79]: Media type
+                      - combobox "Media Type" [ref=e81]:
+                        - option "application/json" [selected]
+                      - generic [ref=e82]:
+                        - text: Controls
+                        - code [ref=e83]: Accept
+                        - text: header.
+                    - generic [ref=e84]:
+                      - tablist [ref=e85]:
+                        - tab "Example Value" [selected] [ref=e86] [cursor=pointer]
+                        - tab "Schema" [ref=e87] [cursor=pointer]
+                      - tabpanel "Example Value" [ref=e88]:
+                        - code [ref=e92]: "\"string\""
+                  - cell "No links" [ref=e93]

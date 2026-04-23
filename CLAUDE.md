@@ -152,4 +152,4 @@ frontend/src/
 3. **버그 수정 전 원인 분석 먼저** — 에러 발생 시 수정 전에 근본 원인과 수정 방향을 먼저 설명하고 동의 후 진행한다.
 
 ### 답변은 반드시 한국어로 해야 합니다.
-### 나의 git user.name은 vega2kvibe2 입니다. 
+### 나의 git user.name은 vega2kvibe2 , git user.email vega2kvibe2@gmail.com 입니다. 

@@ -1,0 +1,101 @@
+- generic [ref=e3]:
+  - generic:
+    - img
+  - generic [ref=e4]:
+    - generic [ref=e8]:
+      - heading "영수증 지출 관리 API 1.0.0 OAS 3.1" [level=1] [ref=e9]:
+        - text: 영수증 지출 관리 API
+        - generic [ref=e10]:
+          - generic [ref=e12]: 1.0.0
+          - generic [ref=e14]: OAS 3.1
+      - link "/openapi.json" [ref=e15] [cursor=pointer]:
+        - /url: /openapi.json
+        - generic [ref=e16]: /openapi.json
+    - generic [ref=e21]:
+      - heading "default Collapse operation" [level=3] [ref=e22] [cursor=pointer]:
+        - link "default" [ref=e23]:
+          - /url: "#/default"
+        - button "Collapse operation" [expanded] [ref=e24]:
+          - img [ref=e25]
+      - generic [ref=e30]:
+        - generic [ref=e31] [cursor=pointer]:
+          - button "GET / Health Check" [expanded] [ref=e32]:
+            - generic [ref=e33]: GET
+            - generic [ref=e34]:
+              - link / [ref=e36]:
+                - /url: "#/default/health_check__get"
+              - generic [ref=e37]: Health Check
+          - generic "Copy to clipboard"
+          - button "get /" [expanded] [ref=e40]:
+            - img [ref=e45]
+        - generic [ref=e48]:
+          - generic [ref=e49]:
+            - generic [ref=e50]:
+              - heading "Parameters" [level=4] [ref=e53] [cursor=pointer]
+              - button "Cancel" [ref=e94] [cursor=pointer]
+            - paragraph [ref=e58]: No parameters
+          - generic [ref=e59]:
+            - button "Execute" [ref=e95] [cursor=pointer]
+            - button "Clear" [ref=e96] [cursor=pointer]
+          - generic [ref=e60]:
+            - heading "Responses" [level=4] [ref=e62]
+            - generic [ref=e63]:
+              - generic [ref=e97]:
+                - generic [ref=e98]:
+                  - generic [ref=e99]:
+                    - heading "Curl" [level=4] [ref=e100]
+                    - button [ref=e102] [cursor=pointer]
+                    - code [ref=e105]: "curl -X 'GET' \\ 'http://localhost:8000/' \\ -H 'accept: application/json'"
+                  - generic [ref=e107]:
+                    - heading "Request URL" [level=4] [ref=e108]
+                    - generic [ref=e109]: http://localhost:8000/
+                  - heading "Server response" [level=4] [ref=e110]
+                  - table [ref=e111]:
+                    - rowgroup [ref=e112]:
+                      - row "Code Details" [ref=e113]:
+                        - cell "Code" [ref=e114]
+                        - cell "Details" [ref=e115]
+                    - rowgroup [ref=e116]:
+                      - 'row "200 Response body Download { \"status\": \"ok\", \"message\": \"영수증 지출 관리 API 서버가 실행 중입니다.\" } Response headers content-length: 86 content-type: application/json date: Thu,23 Apr 2026 06:51:29 GMT server: uvicorn" [ref=e117]':
+                        - cell "200" [ref=e118]
+                        - 'cell "Response body Download { \"status\": \"ok\", \"message\": \"영수증 지출 관리 API 서버가 실행 중입니다.\" } Response headers content-length: 86 content-type: application/json date: Thu,23 Apr 2026 06:51:29 GMT server: uvicorn" [ref=e119]':
+                          - generic [ref=e120]:
+                            - heading "Response body" [level=5] [ref=e121]
+                            - generic [ref=e122]:
+                              - button [ref=e124] [cursor=pointer]
+                              - button "Download" [ref=e125] [cursor=pointer]
+                              - code [ref=e127]: "{ \"status\": \"ok\", \"message\": \"영수증 지출 관리 API 서버가 실행 중입니다.\" }"
+                          - generic [ref=e128]:
+                            - heading "Response headers" [level=5] [ref=e129]
+                            - generic [ref=e130]:
+                              - generic [ref=e131]: "content-length: 86"
+                              - generic [ref=e132]: "content-type: application/json"
+                              - generic [ref=e133]: "date: Thu,23 Apr 2026 06:51:29 GMT"
+                              - generic [ref=e134]: "server: uvicorn"
+                - heading "Responses" [level=4] [ref=e135]
+              - region [ref=e64]:
+                - rowgroup [ref=e65]:
+                  - row "Code Description Links" [ref=e66]:
+                    - cell "Code" [ref=e67]
+                    - cell "Description" [ref=e68]
+                    - cell "Links" [ref=e69]
+                - rowgroup [ref=e70]:
+                  - row "200 Successful Response Media type application/json Controls Accept header. Example Value No links" [ref=e71]:
+                    - cell "200" [ref=e72]
+                    - cell "Successful Response Media type application/json Controls Accept header. Example Value" [ref=e73]:
+                      - paragraph [ref=e76]: Successful Response
+                      - generic [ref=e78]:
+                        - generic [ref=e79]: Media type
+                        - combobox "Media Type" [ref=e81]:
+                          - option "application/json" [selected]
+                        - generic [ref=e82]:
+                          - text: Controls
+                          - code [ref=e83]: Accept
+                          - text: header.
+                      - generic [ref=e84]:
+                        - tablist [ref=e85]:
+                          - tab "Example Value" [selected] [ref=e86] [cursor=pointer]
+                          - tab "Schema" [ref=e87] [cursor=pointer]
+                        - tabpanel "Example Value" [ref=e88]:
+                          - code [ref=e92]: "\"string\""
+                    - cell "No links" [ref=e93]
